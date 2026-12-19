@@ -23,13 +23,13 @@ import {
   WifiOff,
   Workflow,
 } from "lucide-react";
-import { JarvisCore3D } from "D:\TR Studio\jarvis-ai\frontend\src\components\core\JarvisCore3D.tsx";
-import { LaptopBridgePanel } from "D:\TR Studio\jarvis-ai\frontend\src\components\hud\LaptopBridgePanel.tsx";
-import { LiveTasksPanel } from "D:\TR Studio\jarvis-ai\frontend\src\components\hud\LiveTasksPanel.tsx";
-import { VoicePanel } from "D:\TR Studio\jarvis-ai\frontend\src\components\voice\VoicePanel.tsx";
-import { jarvisFetch } from "D:\TR Studio\jarvis-ai\frontend\src\lib\api.ts";
-import { useJarvisStore } from "D:\TR Studio\jarvis-ai\frontend\src\store\useJarvisStore.ts";
-import type { JarvisView } from "D:\TR Studio\jarvis-ai\frontend\src\types\jarvis.ts";
+import { JarvisCore3D } from .src/components/core/JarvisCore3D.tsx";
+import { LaptopBridgePanel } from ".src/components/hud/LaptopBridgePanel.tsx";
+import { LiveTasksPanel } from ".src/components/hud/LiveTasksPanel.tsx";
+import { VoicePanel } from ".src/components/voice/VoicePanel.tsx";
+import { jarvisFetch } from ".src/lib/api.ts";
+import { useJarvisStore } from ".src/store/useJarvisStore.ts";
+import type { JarvisView } from ".src/types/jarvis.ts";
 
 
 const NAV_ITEMS: { id: JarvisView; label: string; icon: React.ComponentType<{ className?: string }> }[] = [
