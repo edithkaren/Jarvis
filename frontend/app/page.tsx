@@ -23,13 +23,14 @@ import {
   WifiOff,
   Workflow,
 } from "lucide-react";
-import { JarvisCore3D } from "@/components/core/JarvisCore3D";
-import { LaptopBridgePanel } from "@/components/hud/LaptopBridgePanel";
-import { LiveTasksPanel } from "@/components/hud/LiveTasksPanel";
-import { VoicePanel } from "@/components/voice/VoicePanel";
-import { jarvisFetch } from "@/lib/api";
-import { useJarvisStore } from "@/store/useJarvisStore";
-import type { JarvisView } from "@/types/jarvis";
+import { JarvisCore3D } from "D:\TR Studio\jarvis-ai\frontend\src\components\core\JarvisCore3D.tsx";
+import { LaptopBridgePanel } from "D:\TR Studio\jarvis-ai\frontend\src\components\hud\LaptopBridgePanel.tsx";
+import { LiveTasksPanel } from "D:\TR Studio\jarvis-ai\frontend\src\components\hud\LiveTasksPanel.tsx";
+import { VoicePanel } from "D:\TR Studio\jarvis-ai\frontend\src\components\voice\VoicePanel.tsx";
+import { jarvisFetch } from "D:\TR Studio\jarvis-ai\frontend\src\lib\api.ts";
+import { useJarvisStore } from "D:\TR Studio\jarvis-ai\frontend\src\store\useJarvisStore.ts";
+import type { JarvisView } from "D:\TR Studio\jarvis-ai\frontend\src\types\jarvis.ts";
+
 
 const NAV_ITEMS: { id: JarvisView; label: string; icon: React.ComponentType<{ className?: string }> }[] = [
   { id: "dashboard", label: "Command HUD", icon: Activity },
